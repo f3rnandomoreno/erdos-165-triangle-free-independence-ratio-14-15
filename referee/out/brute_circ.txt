@@ -1,0 +1,2 @@
+C_13(1,5) n=13 trianglefree=True alpha=4 Z=183 S=507 rho=244/169 ~1.443787 poly=1x^0+13x^1+52x^2+78x^3+39x^4
+C_35(4,6,7,9) n=35 trianglefree=True alpha=8 Z=73926 S=412755 rho=197136/137585 ~1.432831

@@ -1,0 +1,19 @@
+n=31 sets=37 evaluated=36 min_rho=176088/111011=1.586221 alpha=8 Z=22011 S=111011 ties=1 conn={3,7,8,9}
+n=32 sets=151 evaluated=150 min_rho=3/2=1.500000 alpha=16 Z=43046721 S=459165024 ties=1 conn={16}
+n=33 sets=68 evaluated=67 min_rho=327632/218757=1.497698 alpha=8 Z=40954 S=218757 ties=1 conn={4,6,7,9}
+n=34 sets=207 evaluated=206 min_rho=3/2=1.500000 alpha=17 Z=129140163 S=1463588514 ties=1 conn={17}
+n=35 sets=110 evaluated=107 min_rho=197136/137585=1.432831 alpha=8 Z=73926 S=412755 ties=1 conn={4,6,7,9}
+n=36 sets=340 evaluated=339 min_rho=3/2=1.500000 alpha=18 Z=387420489 S=4649045868 ties=1 conn={18}
+n=37 sets=91 evaluated=90 min_rho=339736/211455=1.606659 alpha=10 Z=169868 S=1057275 ties=1 conn={5,6,7,9}
+n=38 sets=366 evaluated=365 min_rho=3/2=1.500000 alpha=19 Z=1162261467 S=14721978582 ties=1 conn={19}
+n=39 sets=156 evaluated=153 min_rho=244/169=1.443787 alpha=12 Z=6128487 S=50936769 ties=1 conn={6,9}
+n=40 sets=690 evaluated=687 min_rho=22/15=1.466667 alpha=16 Z=214358881 S=2338460520 ties=1 conn={8}
+n=41 sets=165 evaluated=164 min_rho=12651294/7988809=1.583627 alpha=12 Z=2108549 S=15977618 ties=1 conn={4,7,9}
+n=42 sets=1020 evaluated=1019 min_rho=3/2=1.500000 alpha=21 Z=10460353203 S=146444944842 ties=1 conn={21}
+n=43 sets=216 evaluated=215 min_rho=750438/480095=1.563103 alpha=10 Z=375219 S=2400475 ties=1 conn={5,7,8,9,11}
+n=44 sets=960 evaluated=959 min_rho=3/2=1.500000 alpha=22 Z=31381059609 S=460255540932 ties=1 conn={22}
+n=45 sets=461 evaluated=460 min_rho=22/15=1.466667 alpha=18 Z=2357947691 S=28938448935 ties=1 conn={9}
+n=46 sets=1209 evaluated=1208 min_rho=3/2=1.500000 alpha=23 Z=94143178827 S=1443528742014 ties=1 conn={23}
+n=47 sets=390 evaluated=389 min_rho=20325438/12745037=1.594773 alpha=12 Z=3387573 S=25490074 ties=1 conn={4,11,12,14}
+n=48 sets=2073 evaluated=2072 min_rho=3/2=1.500000 alpha=24 Z=282429536481 S=4518872583696 ties=1 conn={24}
+GLOBAL min 197136/137585 at n=35

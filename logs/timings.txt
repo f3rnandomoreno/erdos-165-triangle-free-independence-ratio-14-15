@@ -1,0 +1,25 @@
+Wall-clock times of the steps of run_checks.sh, one core of an Apple-silicon laptop, under nice -n 15
+while other computations were running on the machine (so they are upper estimates).
+
+quick mode:
+  witnesses, tamper            < 1 s
+  methodA_n1-12                  2 s
+  methodA_n13                   30 s
+  methodA_n13_K5                 1 s
+  methodB_n12                    1 s
+  circulants_5-48               17 s
+  mckay_16-17 (if MCKAY set)     1 s
+  referee_* steps               ~40 s  (brute force, n <= 13, Theorem 6 on all graphs n <= 9, circulants, McKay)
+FULL=1 adds:
+  methodA_slices_K5             17 s
+  methodA_n14_K6               212 s
+  methodA_K6_n1-13              15 s
+  methodB_n14_K6               224 s   (memory about 0.3 GB)
+  methodB_n15_K5                17 s
+  check289_n1-14              ~1000 s  (17 min; all triangle-free graphs n <= 14, no pruning)
+  referee_all_n14         480-790 s  (8-13 min; 482 s in the referee's run, 786 s in ours under load)
+  methodA_n15_K6              2801 s   (47 min; see timing_methodA_n15_K6.txt)
+  mckay_13-15 (if MCKAY set)    32 s
+
+A second complete run (FULL=1 SKIP_N15=1, from a clean copy, machine load average 10-28) took about 1 h 25 min:
+methodA_n14_K6 579 s, methodB_n14_K6 874 s, check289_n1-14 2214 s, referee_all_n14 1092 s; all logs identical.

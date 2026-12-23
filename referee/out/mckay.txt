@@ -1,0 +1,26 @@
+== McKay r36_13
+lines=275086 n(last)=13 viol289=0
+total_seen=275086 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=4 classes=1 min_rho=244/169 (1.443786982) ties=1 Ls`?XGRQR@B`Kc
+alpha=5 classes=275085 min_rho=429/293 (1.464163823) ties=1 LqK?G?@@?A_E?b
+OVERALL min_rho=244/169 at alpha=4
+== McKay r36_14
+lines=263520 n(last)=14 viol289=0
+total_seen=263520 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=5 classes=263520 min_rho=825/566 (1.457597173) ties=1 M`?GOIAGOaGO@HAE_
+OVERALL min_rho=825/566 at alpha=5
+== McKay r36_15
+lines=64732 n(last)=15 viol289=0
+total_seen=64732 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=5 classes=64732 min_rho=573/395 (1.450632911) ties=1 NoCo?DAAS_CD@EOP@OW
+OVERALL min_rho=573/395 at alpha=5
+== McKay r36_16
+lines=2576 n(last)=16 viol289=0
+total_seen=2576 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=5 classes=2576 min_rho=1065/736 (1.447010870) ties=2 O@`CAACQ@CaKB`BQAQHBD OQ??WYGDIACPPGCPdASCR
+OVERALL min_rho=1065/736 at alpha=5
+== McKay r36_17
+lines=7 n(last)=17 viol289=0
+total_seen=7 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=5 classes=7 min_rho=375/257 (1.459143969) ties=2 P@oGQA?`ACcdCtDYC]Ah?goC PGD?OkeO_WAEGQobP_s`cgU?
+OVERALL min_rho=375/257 at alpha=5

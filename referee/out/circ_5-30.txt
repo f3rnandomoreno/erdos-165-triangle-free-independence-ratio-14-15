@@ -1,0 +1,27 @@
+n=5 sets=2 evaluated=1 min_rho=22/15=1.466667 alpha=2 Z=11 S=15 ties=1 conn={1}
+n=6 sets=4 evaluated=3 min_rho=3/2=1.500000 alpha=3 Z=27 S=54 ties=1 conn={3}
+n=7 sets=2 evaluated=1 min_rho=87/56=1.553571 alpha=3 Z=29 S=56 ties=1 conn={1}
+n=8 sets=6 evaluated=5 min_rho=3/2=1.500000 alpha=4 Z=81 S=216 ties=1 conn={4}
+n=9 sets=2 evaluated=1 min_rho=304/189=1.608466 alpha=4 Z=76 S=189 ties=1 conn={1}
+n=10 sets=9 evaluated=7 min_rho=22/15=1.466667 alpha=4 Z=121 S=330 ties=1 conn={2}
+n=11 sets=3 evaluated=2 min_rho=89/55=1.618182 alpha=4 Z=89 S=220 ties=1 conn={1,3}
+n=12 sets=11 evaluated=10 min_rho=3/2=1.500000 alpha=6 Z=729 S=2916 ties=1 conn={6}
+n=13 sets=4 evaluated=2 min_rho=244/169=1.443787 alpha=4 Z=183 S=507 ties=1 conn={2,3}
+n=14 sets=13 evaluated=12 min_rho=3/2=1.500000 alpha=7 Z=2187 S=10206 ties=1 conn={7}
+n=15 sets=7 evaluated=6 min_rho=22/15=1.466667 alpha=6 Z=1331 S=5445 ties=1 conn={3}
+n=16 sets=17 evaluated=16 min_rho=3/2=1.500000 alpha=8 Z=6561 S=34992 ties=1 conn={8}
+n=17 sets=6 evaluated=5 min_rho=2859/1768=1.617081 alpha=6 Z=953 S=3536 ties=2 conn={2,3}
+n=18 sets=24 evaluated=23 min_rho=3/2=1.500000 alpha=9 Z=19683 S=118098 ties=1 conn={9}
+n=19 sets=7 evaluated=6 min_rho=1902/1159=1.641070 alpha=6 Z=951 S=3477 ties=1 conn={3,4,5}
+n=20 sets=39 evaluated=36 min_rho=22/15=1.466667 alpha=8 Z=14641 S=79860 ties=1 conn={4}
+n=21 sets=12 evaluated=11 min_rho=1821/1190=1.530252 alpha=6 Z=1821 S=7140 ties=1 conn={3,4,5}
+n=22 sets=36 evaluated=35 min_rho=3/2=1.500000 alpha=11 Z=177147 S=1299078 ties=1 conn={11}
+n=23 sets=12 evaluated=11 min_rho=85752/53797=1.593992 alpha=8 Z=10719 S=53797 ties=1 conn={2,3}
+n=24 sets=69 evaluated=68 min_rho=3/2=1.500000 alpha=12 Z=531441 S=4251528 ties=1 conn={12}
+n=25 sets=22 evaluated=21 min_rho=22/15=1.466667 alpha=10 Z=161051 S=1098075 ties=1 conn={5}
+n=26 sets=67 evaluated=60 min_rho=244/169=1.443787 alpha=8 Z=33489 S=185562 ties=1 conn={4,6}
+n=27 sets=24 evaluated=23 min_rho=59476/37287=1.595087 alpha=8 Z=14869 S=74574 ties=1 conn={2,5,6}
+n=28 sets=101 evaluated=100 min_rho=3/2=1.500000 alpha=14 Z=4782969 S=44641044 ties=1 conn={14}
+n=29 sets=29 evaluated=28 min_rho=75016/49445=1.517160 alpha=8 Z=28131 S=148335 ties=1 conn={4,5,7}
+n=30 sets=201 evaluated=199 min_rho=22/15=1.466667 alpha=12 Z=1771561 S=14494590 ties=1 conn={6}
+GLOBAL min 244/169 at n=13

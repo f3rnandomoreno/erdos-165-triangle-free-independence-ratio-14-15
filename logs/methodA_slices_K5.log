@@ -1,0 +1,9 @@
+n=14 K=5 classes=263520 min_rho=825/566 (=1.4575971731) alpha=5 Z=495 S=1698 classes_attaining=1 witness=M?AA@AOQ@gAga_Bg?
+   alpha=5 classes=263520 min_rho=825/566 (=1.4575971731) attained_by=1
+n=15 K=5 classes=64732 min_rho=573/395 (=1.4506329114) alpha=5 Z=573 S=1975 classes_attaining=1 witness=N?AA@AOT?kT?QOJG@Y?
+   alpha=5 classes=64732 min_rho=573/395 (=1.4506329114) attained_by=1
+n=16 K=5 classes=2576 min_rho=1065/736 (=1.4470108696) alpha=5 Z=639 S=2208 classes_attaining=2 witness=O?AA@AOQ@gROTOIg@\?m_
+   alpha=5 classes=2576 min_rho=1065/736 (=1.4470108696) attained_by=2
+n=17 K=5 classes=7 min_rho=375/257 (=1.4591439689) alpha=5 Z=675 S=2313 classes_attaining=2 witness=P?AA@AOq@gIgDsZGRW?VOIh?
+   alpha=5 classes=7 min_rho=375/257 (=1.4591439689) attained_by=2
+K=5 classes=0 (no graph was output)

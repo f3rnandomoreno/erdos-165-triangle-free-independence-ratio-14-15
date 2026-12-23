@@ -1,0 +1,5 @@
+geng nout=194307792 cpu=537.99 K=6
+total_seen=194307792 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=5 classes=20852 min_rho=2535/1709 (1.483323581) ties=5 N?AA@BOi@cH_CpBoIa? N?AA@BOi?k@WJGUOI__ N?AA@BOi?k@WJGTOHH? N?AA@BOTDO@WJGCqUO? N?AAD?Ws?eCcZ?J_@B_
+alpha=6 classes=194286940 min_rho=2178/1447 (1.505183138) ties=1 N??CA?_C?WX?AoP_PGG
+OVERALL min_rho=2535/1709 at alpha=5

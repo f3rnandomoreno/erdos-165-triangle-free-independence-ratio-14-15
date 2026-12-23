@@ -1,0 +1,5 @@
+parents=263520 extensions=84356801
+total_seen=0 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=5 classes=973199 min_rho=573/395 (1.450632911) ties=2 N?CHG`@__IDBSAgG{?? N@?@Oh@_cOG`ECHGx_?
+alpha=6 classes=83383602 min_rho=1980/1297 (1.526599846) ties=1 N`?GOIAGOaGO@HAE_??
+OVERALL min_rho=573/395 at alpha=5

@@ -1,0 +1,23 @@
+# Claimed minimizers.  Format: graph6 <g6> <n> <alpha> <Z> <S> <rho>  or  circulant <n> <s1,...> <alpha> <Z> <S> <rho>
+# m(n) for n = 1..15 (Method A; unique minimizer for every n)
+graph6 @ 1 1 2 1 2/1
+graph6 A_ 2 1 3 2 3/2
+graph6 BO 3 2 6 7 12/7
+graph6 CQ 4 2 9 12 3/2
+graph6 DUW 5 2 11 15 22/15
+graph6 ECO_ 6 3 27 54 3/2
+graph6 FCQ`_ 7 3 33 67 99/67
+graph6 GCQb`o 8 3 39 80 117/80
+graph6 H?`@C_W 9 4 99 267 132/89
+graph6 I?`D@POD? 10 4 121 330 22/15
+graph6 J?`D@POd?{? 11 4 139 381 556/381
+graph6 K?`DA`gd?{Dg 12 4 161 444 161/111
+graph6 L?`DE`gl@YJODg 13 4 183 507 244/169
+graph6 M?AA@AOQ@gAga_Bg? 14 5 495 1698 825/566
+graph6 N?AA@AOT?kT?QOJG@Y? 15 5 573 1975 573/395
+# alpha <= 5 slices for n = 16, 17 (one of the two minimizers in each case; NOT minimizers of m(n))
+graph6 O?AA@AOQ@gROTOIg@\?m_ 16 5 639 2208 1065/736
+graph6 P?AA@AOq@gIgDsZGRW?VOIh? 17 5 675 2313 375/257
+# circulants: C_13(1,5) = minimizer for n = 13; C_35(4,6,7,9) = minimum over circulants with n <= 48 (Davies et al.)
+circulant 13 1,5 4 183 507 244/169
+circulant 35 4,6,7,9 8 73926 412755 197136/137585

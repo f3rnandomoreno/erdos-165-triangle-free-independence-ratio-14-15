@@ -1,0 +1,106 @@
+geng nout=1 K=99
+total_seen=1 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=1 classes=1 min_rho=2/1 (2.000000000) ties=1 @
+OVERALL min_rho=2/1 at alpha=1
+geng nout=2 K=99
+total_seen=2 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=1 classes=1 min_rho=3/2 (1.500000000) ties=1 A_
+alpha=2 classes=1 min_rho=2/1 (2.000000000) ties=1 A?
+OVERALL min_rho=3/2 at alpha=1
+geng nout=3 K=99
+total_seen=3 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=2 classes=2 min_rho=12/7 (1.714285714) ties=1 BO
+alpha=3 classes=1 min_rho=2/1 (2.000000000) ties=1 B?
+OVERALL min_rho=12/7 at alpha=2
+geng nout=7 K=99
+total_seen=7 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=2 classes=3 min_rho=3/2 (1.500000000) ties=1 CQ
+alpha=3 classes=3 min_rho=9/5 (1.800000000) ties=1 CC
+alpha=4 classes=1 min_rho=2/1 (2.000000000) ties=1 C?
+OVERALL min_rho=3/2 at alpha=2
+geng nout=14 K=99
+total_seen=14 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=2 classes=1 min_rho=22/15 (1.466666667) ties=1 DUW
+alpha=3 classes=8 min_rho=18/11 (1.636363636) ties=1 DCO
+alpha=4 classes=4 min_rho=24/13 (1.846153846) ties=1 D?_
+alpha=5 classes=1 min_rho=2/1 (2.000000000) ties=1 D??
+OVERALL min_rho=22/15 at alpha=2
+geng nout=38 K=99
+total_seen=38 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=3 classes=15 min_rho=3/2 (1.500000000) ties=1 ECO_
+alpha=4 classes=17 min_rho=12/7 (1.714285714) ties=1 E?`?
+alpha=5 classes=5 min_rho=15/8 (1.875000000) ties=1 E?A?
+alpha=6 classes=1 min_rho=2/1 (2.000000000) ties=1 E???
+OVERALL min_rho=3/2 at alpha=3
+geng nout=107 K=99
+total_seen=107 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=3 classes=9 min_rho=99/67 (1.477611940) ties=1 FCQ`_
+alpha=4 classes=62 min_rho=8/5 (1.600000000) ties=1 F?`@?
+alpha=5 classes=29 min_rho=30/17 (1.764705882) ties=1 F?AA?
+alpha=6 classes=6 min_rho=36/19 (1.894736842) ties=1 F??C?
+alpha=7 classes=1 min_rho=2/1 (2.000000000) ties=1 F????
+OVERALL min_rho=99/67 at alpha=3
+geng nout=410 K=99
+total_seen=410 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=3 classes=3 min_rho=117/80 (1.462500000) ties=1 GCQb`o
+alpha=4 classes=176 min_rho=3/2 (1.500000000) ties=1 G?`@?_
+alpha=5 classes=177 min_rho=5/3 (1.666666667) ties=1 G?AA@?
+alpha=6 classes=46 min_rho=9/5 (1.800000000) ties=1 G??CA?
+alpha=7 classes=7 min_rho=21/11 (1.909090909) ties=1 G???C?
+alpha=8 classes=1 min_rho=2/1 (2.000000000) ties=1 G?????
+OVERALL min_rho=117/80 at alpha=3
+geng nout=1897 K=99
+total_seen=1897 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=4 classes=290 min_rho=132/89 (1.483146067) ties=1 H?`@C_W
+alpha=5 classes=1117 min_rho=30/19 (1.578947368) ties=1 H?AA@?O
+alpha=6 classes=414 min_rho=12/7 (1.714285714) ties=1 H??CA?_
+alpha=7 classes=67 min_rho=42/23 (1.826086957) ties=1 H???C@?
+alpha=8 classes=8 min_rho=48/25 (1.920000000) ties=1 H????A?
+alpha=9 classes=1 min_rho=2/1 (2.000000000) ties=1 H??????
+OVERALL min_rho=132/89 at alpha=4
+geng nout=12172 K=99
+total_seen=12172 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=4 classes=313 min_rho=22/15 (1.466666667) ties=1 I?`D@POD?
+alpha=5 classes=6344 min_rho=3/2 (1.500000000) ties=1 I?AA@?OA?
+alpha=6 classes=4560 min_rho=18/11 (1.636363636) ties=1 I??CA?_C?
+alpha=7 classes=851 min_rho=7/4 (1.750000000) ties=1 I???C@?G?
+alpha=8 classes=94 min_rho=24/13 (1.846153846) ties=1 I????A?O?
+alpha=9 classes=9 min_rho=27/14 (1.928571429) ties=1 I??????_?
+alpha=10 classes=1 min_rho=2/1 (2.000000000) ties=1 I????????
+OVERALL min_rho=22/15 at alpha=4
+geng nout=105071 K=99
+total_seen=105071 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=4 classes=105 min_rho=556/381 (1.459317585) ties=1 J?`D@POd?{?
+alpha=5 classes=30290 min_rho=55/37 (1.486486486) ties=1 J?AA@?Oa?W?
+alpha=6 classes=58211 min_rho=36/23 (1.565217391) ties=1 J??CA?_C?O?
+alpha=7 classes=14727 min_rho=42/25 (1.680000000) ties=1 J???C@?G?_?
+alpha=8 classes=1601 min_rho=16/9 (1.777777778) ties=1 J????A?O@??
+alpha=9 classes=126 min_rho=54/29 (1.862068966) ties=1 J??????_A??
+alpha=10 classes=10 min_rho=60/31 (1.935483871) ties=1 J???????C??
+alpha=11 classes=1 min_rho=2/1 (2.000000000) ties=1 J??????????
+OVERALL min_rho=556/381 at alpha=4
+geng nout=1262180 K=99
+total_seen=1262180 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=4 classes=12 min_rho=161/111 (1.450450450) ties=1 K?`DA`gd?{Dg
+alpha=5 classes=116780 min_rho=165/112 (1.473214286) ties=1 K?AA@AODAO@O
+alpha=6 classes=768527 min_rho=3/2 (1.500000000) ties=1 K??CA?_C?O?_
+alpha=7 classes=332530 min_rho=21/13 (1.615384615) ties=1 K???C@?G?_@?
+alpha=8 classes=41333 min_rho=12/7 (1.714285714) ties=1 K????A?O@?A?
+alpha=9 classes=2821 min_rho=9/5 (1.800000000) ties=1 K??????_A?C?
+alpha=10 classes=165 min_rho=15/8 (1.875000000) ties=1 K???????C?G?
+alpha=11 classes=11 min_rho=33/17 (1.941176471) ties=1 K?????????O?
+alpha=12 classes=1 min_rho=2/1 (2.000000000) ties=1 K???????????
+OVERALL min_rho=161/111 at alpha=4
+geng nout=20797002 K=99
+total_seen=20797002 skipped(alpha>K)=0 triangle_found=0 thm6_violations=0
+alpha=4 classes=1 min_rho=244/169 (1.443786982) ties=1 L?`DE`gl@YJODg
+alpha=5 classes=275085 min_rho=429/293 (1.464163823) ties=1 L?AA@AODAODOAo
+alpha=6 classes=9754208 min_rho=198/133 (1.488721805) ties=1 L??CA?_C?OO_@_
+alpha=7 classes=9141434 min_rho=14/9 (1.555555556) ties=1 L???C@?G?_@?@?
+alpha=8 classes=1516342 min_rho=48/29 (1.655172414) ties=1 L????A?O@?A?A?
+alpha=9 classes=104987 min_rho=54/31 (1.741935484) ties=1 L??????_A?C?C?
+alpha=10 classes=4722 min_rho=20/11 (1.818181818) ties=1 L???????C?G?G?
+alpha=11 classes=210 min_rho=66/35 (1.885714286) ties=1 L?????????O?O?
+alpha=12 classes=12 min_rho=72/37 (1.945945946) ties=1 L???????????_?
+alpha=13 classes=1 min_rho=2/1 (2.000000000) ties=1 L?????????????
+OVERALL min_rho=244/169 at alpha=4

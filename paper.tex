@@ -1,0 +1,421 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{Maximum versus average independent set size in small triangle-free graphs:\\
+exact minima through 15 vertices\\[2pt]
+\large Data for Erd\H{o}s Problem \#165}
+\author{Fernando Moreno Ruiz}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a graph $G$ let $\rho(G)=\alpha(G)/\mu(G)$, where $\mu(G)$ is the mean size of an independent set of $G$ chosen
+uniformly at random. Davies, Jenssen, Perkins and Roberts conjectured that $\rho(G)\ge 4/3$ for every triangle-free
+graph. They observed that any constant strictly greater than $1$ in place of $4/3$ would improve Shearer's upper bound
+on $R(3,k)$, which is the subject of Erd\H{o}s Problem \#165.
+
+A working report on the Erd\H{o}s Problem a Day site determined the minimum of $\rho$ over all triangle-free graphs on
+$n\le13$ vertices. We extend this exact table to $n=14$ and $n=15$:
+\[
+\min_{|G|=14}\rho(G)=\frac{825}{566}\approx1.457597,\qquad
+\min_{|G|=15}\rho(G)=\frac{573}{395}\approx1.450633 .
+\]
+In both cases the minimum is attained by a unique graph up to isomorphism. These exact values, their uniqueness, and
+the resulting non-monotone pattern are what is new here.
+
+As a corollary, $\rho\ge244/169\approx1.4438$ for every triangle-free graph on at most $15$ vertices. An unreviewed claim
+posted on GitHub, if correct, already gives $\rho>4/3$ for all orders up to $192$. For $n\le15$ our exact minima are
+quantitatively stronger than its bound: at $n=15$ it gives $\rho>289/211\approx1.3697$, against $m(15)\approx1.4506$.
+
+We also give the minimum over the graphs with $\alpha\le5$ on $16$ and $17$ vertices; these are not complete rows. Over
+all triangle-free circulants on at most $48$ vertices, the minimum is attained by the $35$-vertex cyclic graph already
+found by Davies et al.
+
+All arithmetic is exact. The row $n=14$ is confirmed by a second generator that does not use \texttt{geng}, and also
+by an independent referee's complete enumeration without pruning. These are finite data, and they do not bear on the
+asymptotics of $R(3,k)$.
+\end{abstract}
+
+\section{Background}
+
+Erd\H{o}s Problem \#165 asks for the asymptotics of $R(3,k)$. Shearer's theorem gives $R(3,k)\le(1+o(1))k^2/\log k$.
+Hefty, Horn, King and Pfender~\cite{HHKP} prove $R(3,k)\ge(\tfrac12+o(1))k^2/\log k$.
+
+Davies, Jenssen, Perkins and Roberts~\cite{DJPR} study the hard-core model; we use arXiv:1606.01043v2, the current
+version. For $\lambda>0$, an independent set $I$ of $G$ is chosen with probability proportional to $\lambda^{|I|}$, and
+$\overline{\alpha}_G(\lambda)$ denotes the expected size of $I$. For $\lambda=1$ this is the uniform distribution on all
+independent sets of $G$, the empty set included. So $\overline\alpha_G(1)$ is the average size of an independent set.
+
+Their Section~5 states the following (quoted literally, in their notation; the citation in brackets is theirs):
+\begin{quote}
+\textbf{Conjecture 1.} \emph{For every triangle-free graph $G$, $\dfrac{\alpha(G)}{\overline{\alpha}_G(1)} \ge 4/3.$}
+
+Replacing $4/3$ with any number strictly greater than $1$ would give an improvement to the $R(3,k)$ bound. The graph
+with the smallest ratio $\alpha/\overline{\alpha}(1)$ we have found is the triangle-free cyclic graph that exhibits the
+bound $R(3,9)\ge36$ [Grinstead--Roberts]. For this graph $\alpha/\overline{\alpha}(1)=\frac{197136}{137585} =
+1.43283\dots$.
+\end{quote}
+A lemma in the same section records that Conjecture~1 implies $R(3,k)\le(3/4+o(1))k^2/\log k$. The section also
+states two further conjectures. Conjecture~2 asks for $\rho\ge2-o_d(1)$ in triangle-free graphs of minimum degree $d$.
+Zheng, Zhang, Avigad, Tetali and Welleck~\cite{FAR} refute Conjecture~2 (Appendix~C.3), using $C_5\,\square\,K_{m,m}$, whose
+ratio tends to $24/13$. They note that Conjecture~1, the one tested here, is untouched.
+
+They also prove the following general bound (quoted literally):
+\begin{quote}
+\textbf{Theorem 6.} \emph{For any graph $G$, $\dfrac{\alpha(G)}{\overline \alpha_G(\lambda)} \ge 1+
+\dfrac{\alpha(G)}{\lambda n}$, or equivalently, $P(\lambda) \ge (\frac{\lambda}{\alpha} + \frac{1}{n}) P'(\lambda)$.
+This is tight when $G$ is a union of $r$-cliques, for any $r$.}
+\end{quote}
+Here $n=|V(G)|$ and $P$ is the independence polynomial. The proof compares coefficients, using an inequality of Moon and
+Moser.
+
+A working report on the Erd\H{o}s Problem a Day site~\cite{EPD}, dated 26 July 2026, enumerated all triangle-free graphs
+through $13$ vertices. It found that the minimum of $\alpha/\overline\alpha_G(1)$ there is $244/169$, attained only at
+$n=13$, by the circulant $C_{13}(\pm1,\pm5)$. It estimated the cost of the next row at under one core-hour, and added that
+``it would add only another finite row and would not attack the missing asymptotic lemma''. We agree with that description
+of its scope. Section~\ref{sec:value} says what the present data are worth.
+
+\paragraph{An unreviewed claim.} A result posted in a public GitHub repository~\cite{GH} (pull request \#1934, merged
+on 13 December 2026, linked to issue \#1919) claims that every nonempty triangle-free graph
+on $n$ vertices satisfies
+\[
+289\,\mu(G) < n+208\,\alpha(G).
+\]
+This would give $\rho(G)>289\alpha/(n+208\alpha)$, and hence $\rho>4/3$ whenever $\alpha/n\ge4/35$, in particular for all
+$n\le192$. The claim has no peer review, and we have not verified it. The same repository added a Lean formalization on 18 December 2026 (commit \texttt{174d8c2}), which we have not compiled.
+
+The qualitative statement ``Conjecture~1 holds for $n\le15$'' does not need it: Theorem~6 of~\cite{DJPR} gives $\rho\ge1+\alpha/n\ge4/3$ whenever $\alpha\ge n/3$, and for $n\le15$ the only triangle-free graphs with $\alpha<n/3$ have $n=13$ and $\alpha=4$, a case covered by the report~\cite{EPD}. The GitHub claim, if correct, extends it to all $n\le192$. It does not give the exact
+values $m(14)$ and $m(15)$, the uniqueness of the minimizers, or the pattern of Section~\ref{sec:mono}. For $n\le15$ our
+bounds are also quantitatively stronger. The claimed lower bound $289\alpha/(n+208\alpha)$ increases with $\alpha$, so
+over all triangle-free graphs on $n$ vertices it is smallest at $\alpha=a(n)$:
+\begin{center}\small
+\begin{tabular}{rrll}
+\toprule
+$n$ & $a(n)$ & claimed bound $289a(n)/(n+208a(n))$ & exact $m(n)$ (this note)\\
+\midrule
+13 & 4 & $1156/845\approx1.3680$ & $244/169\approx1.4438$\\
+14 & 5 & $85/62\approx1.3710$ & $825/566\approx1.4576$\\
+15 & 5 & $289/211\approx1.3697$ & $573/395\approx1.4506$\\
+\bottomrule
+\end{tabular}
+\end{center}
+We tested the claimed inequality, in the exact form $289\,S<(n+208\alpha)Z$, on every triangle-free graph with $n\le14$ (all
+$467{,}871{,}369$ classes at $n=14$) and found no violation. The referee found none on McKay's $605{,}921$ $(3,6)$-graphs with
+$13\le n\le17$.
+
+\section{Definitions and the pruning lemma}
+
+All graphs are finite and simple. For a graph $G$ on $n$ vertices let $i_k(G)$ be the number of independent sets of size
+$k$, with $i_0=1$, and let $P_G(x)=\sum_k i_k(G)x^k$. Put
+\[
+Z(G)=P_G(1),\qquad S(G)=P_G'(1),\qquad \mu(G)=\frac{S(G)}{Z(G)}=\overline\alpha_G(1),\qquad
+\rho(G)=\frac{\alpha(G)}{\mu(G)}=\frac{\alpha(G)\,Z(G)}{S(G)} .
+\]
+The numbers $\alpha$, $Z$ and $S$ are integers, and every comparison of values of $\rho$ below is done by exact
+cross-multiplication. Splitting the independent sets according to whether they contain a vertex $v$ gives
+\[
+Z(G)=Z(G-v)+Z(G-N[v]),\qquad S(G)=S(G-v)+S(G-N[v])+Z(G-N[v]).
+\]
+For $n\ge1$ let $m(n)$ be the minimum of $\rho(G)$, and $a(n)$ the minimum of $\alpha(G)$, over the triangle-free graphs
+$G$ on $n$ vertices. Then $R(3,k)=\min\{n:a(n)\ge k\}$.
+
+\begin{lemma}[pruning]\label{lem:prune}
+Let $n\ge1$ and $K\ge0$, and let $r$ be the minimum of $\rho$ over the triangle-free graphs on $n$ vertices with
+$\alpha\le K$. Suppose $r<1+(K+1)/n$. Then $m(n)=r$, and every triangle-free graph $G$ on $n$ vertices with
+$\rho(G)=m(n)$ has $\alpha(G)\le K$.
+\end{lemma}
+\begin{proof}
+If $G$ is triangle-free on $n$ vertices with $\alpha(G)\ge K+1$, then Theorem~6 with $\lambda=1$ gives
+$\rho(G)\ge1+\alpha(G)/n\ge1+(K+1)/n>r$.
+\end{proof}
+
+The triangle-free graphs with $\alpha\le K$ form a class that is closed under deleting vertices. This is what makes them
+easy to generate.
+
+\section{Methods}
+
+\subsection*{Method A: \texttt{geng} with a pruning hook}
+We use \texttt{geng} from nauty~2.9.3~\cite{nauty} with option \texttt{-t}, which outputs one triangle-free graph from each
+isomorphism class. Our file \texttt{code/prune165.c} adds two hooks.
+\begin{itemize}
+\item The PRUNE hook rejects an intermediate graph whose newest vertex lies in an independent set of size $K+1$. The
+parent already has $\alpha\le K$, so this rejects exactly the graphs with $\alpha>K$. Since $\alpha$ does not increase
+under deleting vertices, the output is one representative of each class of triangle-free graphs on $n$ vertices with
+$\alpha\le K$.
+\item The OUTPROC hook computes $\alpha$, $Z$ and $S$ of each output graph by the recursions above, in 64-bit integers
+($Z\le2^n$). It records the minimum of $\rho$, the number of classes attaining it, one witness, and the minimum for each
+value of $\alpha$.
+\end{itemize}
+The program is built from the nauty sources with
+\begin{center}\small
+\texttt{cc -O3 -DMAXN=WORDSIZE -DWORDSIZE=32 -DPRUNE=prune165 -DOUTPROC=out165 geng.c prune165.c gtools.c nauty.c ...}
+\end{center}
+by the script \texttt{code/build\_geng165.sh}.
+
+\subsection*{Method B: a separate generator}
+\texttt{code/ext165.c} does not use \texttt{geng}. It builds the triangle-free graphs with $\alpha\le K$ level by level,
+starting from $K_1$. To a parent $H$ it adds a vertex $v$ whose neighbourhood $N$ is an independent set of $H$. It keeps the
+child if $\alpha\le K$ and $v$ has minimum degree in the child. Every class arises in this way: delete a vertex of minimum
+degree and use induction.
+
+Levels below the target $T$ are deduplicated exactly. For this the program uses the canonical labelling of nauty's
+\texttt{densenauty} and stores the full canonical adjacency matrix, so no hash collision can lose a graph.
+
+The target level is not deduplicated: every extension is evaluated. The program tabulates $Z$, $S$ and $\alpha$ of $H[U]$
+for all $U\subseteq V(H)$ and uses
+\begin{gather*}
+Z(H+v)=Z(H)+Z(H-N),\qquad S(H+v)=S(H)+S(H-N)+Z(H-N),\\
+\alpha(H+v)=\max(\alpha(H),1+\alpha(H-N)).
+\end{gather*}
+So the minimum at level $T$ is exact, even though a class may be evaluated several times. The minimizers are then grouped
+into classes by canonical labelling.
+
+Methods A and B are independent except for nauty: \texttt{geng} also relies on nauty's canonical labelling for its
+isomorph rejection, and Method~B uses the same routine to deduplicate. With that caveat, the level counts of Method~B
+check the class counts that \texttt{geng} produces.
+
+\subsection*{Method C: McKay's lists}
+McKay~\cite{McKay} publishes lists of all $(3,6)$-Ramsey graphs, that is, all triangle-free graphs with $\alpha\le5$, for
+$n=13,\dots,17$ vertices. \texttt{code/mckay\_slices.py} uses only the Python standard library. For each listed graph it
+checks that the graph is triangle-free with $\alpha\le5$, and it computes $\rho$ exactly.
+
+\subsection*{Witness verifier}
+\texttt{code/verify\_witness.py} also uses only the standard library. It decodes each claimed minimizer and runs over all
+$2^n$ vertex subsets to obtain $\alpha$, $Z$, $S$ and $P_G$; there is no recursion and no code shared with the C
+programs. It tests every triple of vertices for a triangle and compares $\rho$ as an exact fraction.
+
+With \texttt{--tamper} it alters every line, in one of three ways: a vertex pair toggled, a circulant's connection set
+changed, or the claimed $\rho$ changed. It checks that every altered line is rejected.
+
+\section{Results}
+
+\subsection{Complete rows for $n\le15$}
+
+\begin{theorem}\label{thm:main}
+The values $m(n)$ for $n\le 15$ are those in Table~\ref{tab:main}, and for each $n$ the minimizer is unique up to
+isomorphism. In particular
+\[
+m(14)=\frac{825}{566},\qquad m(15)=\frac{573}{395},
+\]
+and $\rho(G)\ge 244/169>4/3$ for every triangle-free graph on at most $15$ vertices.
+\end{theorem}
+
+\begin{table}[ht]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrlll}
+\toprule
+$n$ & classes scanned & $a(n)$ & $m(n)$ & $\approx$ & $P_G(x)$ of the minimizer\\
+\midrule
+1 & all: 1 & 1 & $2$ & 2.000000 & $1+x$\\
+2 & all: 2 & 1 & $3/2$ & 1.500000 & $1+2x$\\
+3 & all: 3 & 2 & $12/7$ & 1.714286 & $1+3x+2x^2$\\
+4 & all: 7 & 2 & $3/2$ & 1.500000 & $1+4x+4x^2$\\
+5 & all: 14 & 2 & $22/15$ & 1.466667 & $1+5x+5x^2$\\
+6 & all: 38 & 3 & $3/2$ & 1.500000 & $1+6x+12x^2+8x^3$\\
+7 & all: 107 & 3 & $99/67$ & 1.477612 & $1+7x+15x^2+10x^3$\\
+8 & all: 410 & 3 & $117/80$ & 1.462500 & $1+8x+18x^2+12x^3$\\
+9 & all: 1{,}897 & 4 & $132/89$ & 1.483146 & $1+9x+29x^2+40x^3+20x^4$\\
+10 & all: 12{,}172 & 4 & $22/15$ & 1.466667 & $1+10x+35x^2+50x^3+25x^4$\\
+11 & all: 105{,}071 & 4 & $556/381$ & 1.459318 & $1+11x+40x^2+58x^3+29x^4$\\
+12 & all: 1{,}262{,}180 & 4 & $161/111$ & 1.450450 & $1+12x+46x^2+68x^3+34x^4$\\
+13 & all: 20{,}797{,}002 & 4 & $244/169$ & 1.443787 & $1+13x+52x^2+78x^3+39x^4$\\
+\textbf{14} & $\alpha\le6$: 113{,}515{,}631 & 5 & $\mathbf{825/566}$ & 1.457597 & $1+14x+71x^2+164x^3+175x^4+70x^5$\\
+\textbf{15} & $\alpha\le6$: 1{,}078{,}421{,}860 & 5 & $\mathbf{573/395}$ & 1.450633 & $1+15x+80x^2+190x^3+205x^4+82x^5$\\
+\bottomrule
+\end{tabular}
+\caption{Exact minima of $\rho$ over triangle-free graphs on $n$ vertices. Every minimizer has $\alpha=a(n)$. Rows
+$n\le13$ agree with~\cite{EPD}; rows $14$ and $15$ are new. In total there are $467{,}871{,}369$ triangle-free graphs on
+$14$ vertices and $14{,}232{,}552{,}452$ on $15$ vertices~\cite{OEIS}.}\label{tab:main}
+\end{table}
+
+\begin{proof}[Proof (computer-assisted)]
+\emph{Rows $n\le13$.} Method~A was run with no pruning, over all triangle-free graphs. Its class counts are those of OEIS
+A006785~\cite{OEIS}, and its minima and minimizers agree with~\cite{EPD}. Method~B, run without pruning up to $T=12$, gives
+the same class counts for $n\le11$ and the same minimum and unique minimizer for $n=12$.
+
+\emph{Row $14$.} Method~A with $K=6$ scans $113{,}515{,}631$ classes, and the minimum $825/566$ is attained by one class.
+(Method~A without any pruning, over all $467{,}871{,}369$ classes, gives the same result without using Theorem~6; this is
+the run \texttt{check289\_n1-14} of Section~\ref{sec:repro}.)
+Since $825/566<3/2=1+7/14$, Lemma~\ref{lem:prune} gives $m(14)=825/566$. It also shows that every minimizer is among the
+scanned classes, so the minimizer is unique. Method~B with $K=6$ independently gives the same minimum, attained by a single
+class. It also gives the same number of classes with $\alpha\le6$ as Method~A on every level $n\le13$; for
+$n=1,\dots,13$ these are
+\[1,\ 2,\ 3,\ 7,\ 14,\ 38,\ 106,\ 402,\ 1821,\ 11217,\ 88606,\ 885319,\ 10029294.\]
+
+\emph{Row $15$.} Method~A with $K=6$ scans $1{,}078{,}421{,}860$ classes. The minimum $573/395$ is attained by one class,
+which has $\alpha=5$. The least value of $\rho$ among the classes with $\alpha=6$ is $22/15$, attained only by $3C_5$.
+Since $573/395<22/15=1+7/15$, Lemma~\ref{lem:prune} applies as for $n=14$.
+
+The verifier confirms every minimizer.
+\end{proof}
+
+\paragraph{What each method covers.}
+\begin{itemize}
+\item Rows $n\le13$: Method~A over all graphs, and the earlier report~\cite{EPD}; row $12$ also Method~B.
+\item Row $14$: covered completely by Method~A (with $K=6$, and also without pruning) and by Method~B. Method~C covers the part with $\alpha\le5$: on its
+$263{,}520$ graphs it gives the same minimum and the same unique minimizer.
+\item Row $15$, part with $\alpha\le5$: covered by all three methods.
+  \begin{itemize}
+  \item Method~B with $K=5$ gives the level counts $275{,}086$ and $263{,}520$ at $n=13$ and $14$, equal to McKay's, and
+  the same minimum $573/395$, attained by one class.
+  \item Method~C gives the same minimum over McKay's $64{,}732$ graphs.
+  \end{itemize}
+\item Row $15$, part with $\alpha=6$ (about $1.08\times10^9$ classes): generated only by \texttt{geng}. This holds for our
+Method~A and also for the referee's check, which uses its own PRUNE and evaluation code but the same generator. A run of
+Method~B with $K=6$ at $n=15$ was beyond our time budget.
+\end{itemize}
+In every case the witnesses are checked by brute force.
+
+The minimizers in graph6 format are
+\begin{center}\small
+\begin{tabular}{rl}
+$n=13$: & \verb!L?`DE`gl@YJODg!\quad (the circulant $C_{13}(\pm1,\pm5)$),\\
+$n=14$: & \verb!M?AA@AOQ@gAga_Bg?!\\
+$n=15$: & \verb!N?AA@AOT?kT?QOJG@Y?!
+\end{tabular}
+\end{center}
+All the minimizers for $n=1,\dots,15$ are in \texttt{witnesses.txt}.
+
+\subsection{Graphs with $\alpha\le5$ on $16$ and $17$ vertices}
+Method~A with $K=5$ scans exactly the triangle-free graphs with $\alpha\le5$. Since $R(3,6)=18$, these exist only for
+$n\le17$. For $n=14,\dots,18$ the class counts are $263{,}520$, $64{,}732$, $2{,}576$, $7$ and $0$, equal to McKay's
+counts~\cite{McKay}. Method~C, run on McKay's lists, gives the same minima and the same numbers of minimizers.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{rrlr}
+\toprule
+$n$ & classes with $\alpha\le5$ & $\min\rho$ over them & classes attaining\\
+\midrule
+16 & 2{,}576 & $1065/736\approx1.447011$ & 2\\
+17 & 7 & $375/257\approx1.459144$ & 2\\
+\bottomrule
+\end{tabular}
+\caption{Minimum of $\rho$ over triangle-free graphs with $\alpha\le5$. These are \emph{not} the values $m(16)$ and $m(17)$:
+graphs with $\alpha=6$ or $7$ were not scanned, and Lemma~\ref{lem:prune} with $K=5$ does not apply, since
+$1+6/16<1.447$.}\label{tab:slice}
+\end{table}
+
+Settling $m(16)$ in the same way would mean scanning the graphs with $\alpha\le7$ on $16$ vertices. Extrapolating from
+$n=14$ to $n=15$, we estimate this at tens of core-hours, and we did not attempt it.
+
+\subsection{Circulant graphs}
+\texttt{code/circ165.c} evaluates every triangle-free circulant $C_n(S)$ with $5\le n\le48$. It takes one connection set
+per orbit under multiplication by units of $\mathbb Z_n$, and its arithmetic is exact (64-bit integers). The counts it prints are
+numbers of such orbits, not of isomorphism classes: distinct orbits can give isomorphic circulants. This does not affect
+the minima.
+
+The minimum over all of them is $197136/137585\approx1.432831$. It is attained at $n=35$ by
+$C_{35}(\pm4,\pm6,\pm7,\pm9)$, with $\alpha=8$, $Z=73926$ and $S=412755$. This is the value Davies et al.\ report for the
+cyclic $R(3,9)$ graph, so no triangle-free circulant on at most $48$ vertices goes below it. The minima for each $n$ are in
+\texttt{logs/circulants\_5-48.log}.
+
+The value of $\rho$ for a disjoint union of copies of $G$ equals $\rho(G)$. This is why, for example, the rows $n=26$ and
+$n=39$ repeat the value $244/169$ of $C_{13}$.
+
+\subsection{The row minima are not monotone}\label{sec:mono}
+For $n\le15$:
+\begin{itemize}
+\item $m(n)$ increases exactly at $n=3,6,9,14$. These are the Ramsey numbers $R(3,k)$ for $k=2,\dots,5$, where $a(n)$
+increases.
+\item $m(n)$ decreases strictly on each range $R(3,k)\le n<R(3,k+1)$.
+\item Every minimizer has $\alpha=a(n)$.
+\end{itemize}
+The earlier table already showed the increases at $n=3,6,9$. The new rows show the increase at $R(3,5)=14$, followed by a
+decrease at $15$.
+
+We do not know whether the pattern persists up to $R(3,6)=18$. Inside the $\alpha\le5$ slice the minimum rises from
+$n=16$ to $n=17$, but the complete rows $16$ and $17$ are unknown.
+
+\section{What the result is worth}\label{sec:value}
+\begin{itemize}
+\item It is finite data. No finite table proves Conjecture~1 or improves the constant in Shearer's bound, and nothing here
+bears on the asymptotics of $R(3,k)$.
+\item It tests directly the inequality that would improve Shearer's bound. By~\cite{DJPR}, any uniform bound $\rho\ge c>1$
+over triangle-free graphs improves the upper bound on $R(3,k)$. The data locate the smallest known values of $\rho$:
+$244/169$ over all graphs with $n\le15$, and $197136/137585$ over circulants with $n\le48$. Neither is close to $4/3$.
+\item It completes the step the earlier report left open, and one more. Row $14$ is confirmed by an independent second
+generator and by the referee's complete enumeration. Row $15$ goes one step beyond, and every minimizer is checked by
+brute force.
+\item The corollary $\rho>4/3$ for $n\le15$ is \emph{not} the point. If the unreviewed GitHub claim is correct, it already
+gives $\rho>4/3$ up to $n=192$. For $n\le15$ the exact minima are about $0.08$ larger than its bound.
+\end{itemize}
+We stop at row $15$ because row $16$ would cost tens of core-hours.
+
+\section{Reproducibility}\label{sec:repro}
+\texttt{run\_checks.sh} builds our three C programs and the referee's programs from the nauty~2.9.3 sources. It runs each
+step as a single \texttt{nice}d process, compares the referee's results with ours (\texttt{code/compare\_referee.py}), and
+compares every output with \texttt{logs/}.
+
+The quick mode takes about two minutes. It runs:
+\begin{itemize}
+\item the witness verifier and the tamper test;
+\item Method~A for $n\le13$ without pruning, and for $n=13$ with $K=5$;
+\item Method~B for $n=12$;
+\item the circulant scan;
+\item the referee's brute force on all witnesses, its complete enumeration for $n\le13$, its Theorem~6 check on all graphs
+with $n\le9$, and its circulant scan.
+\end{itemize}
+
+\texttt{FULL=1} adds the following; times are on one laptop core:
+\begin{itemize}
+\item the $\alpha\le5$ slices;
+\item Method~A for $n=14$ (4~min);
+\item Method~B for $n=14$ (4~min);
+\item Method~B for $n=15$ with $K=5$;
+\item the test of the unreviewed inequality on all triangle-free graphs with $n\le14$ (17~min);
+\item the referee's complete enumeration for $n=14$ (8--13~min);
+\item Method~A for $n=15$ (47~min).
+\end{itemize}
+
+With \texttt{MCKAY=}\emph{dir}, Method~C and the referee's \texttt{evalg6} also run on McKay's lists.
+
+\section{How this was produced}
+This work was produced with AI agents: Claude Opus 5.5 (Anthropic) in Claude Code, coordinating Claude subagents. One
+agent surveyed open Erd\H{o}s problems and chose this one after a pilot computation. It then wrote the programs, ran the
+computations and wrote this note.
+
+A second agent then acted as an independent referee. It did not see our assessment of the result, and it wrote its own
+programs before reading ours. It found no error, and it checked the following.
+\begin{itemize}
+\item Theorem~6 of DJPR, against the TeX source of arXiv:1606.01043v2, rereading the proof. It also checked the theorem
+numerically, with no violation, on all graphs with $n\le9$ and on all triangle-free graphs with $n\le14$.
+\item Row $14$ completely and without pruning, so without using Theorem~6: exact $\rho$ for all $467{,}871{,}369$
+triangle-free classes (482~s). Result: $m(14)=825/566$, with a unique minimizer.
+\item Row $15$ with its own PRUNE hook and evaluator for $\alpha\le6$. Result: the same $1{,}078{,}421{,}860$ classes,
+$m(15)=573/395$ with a unique minimizer, and $22/15$ (only $3C_5$) as the least value for $\alpha=6$. Its generator for the
+$\alpha=6$ part is again \texttt{geng}.
+\item McKay's lists for $\alpha\le5$ and $n\le17$.
+\item All the witnesses, by brute force.
+\item The circulants with $5\le n\le48$.
+\item Prior work: it found arXiv:2608.16977 and the unreviewed GitHub claim discussed in Section~1. It found no earlier
+computation of $m(14)$ or $m(15)$.
+\end{itemize}
+It suggested citing the two items of prior work and clarifying the independence of the methods and the term ``orbits''
+for circulants; this version does so. Its code and outputs are in \texttt{referee/}, and \texttt{run\_checks.sh} reruns
+the fast parts and compares them with ours.
+
+\begin{thebibliography}{9}
+\bibitem{DJPR} E.~Davies, M.~Jenssen, W.~Perkins, B.~Roberts, \emph{On the average size of independent sets in
+triangle-free graphs}, Proc.\ Amer.\ Math.\ Soc.\ 146 (2018), 111--124, doi:10.1090/proc/13728; arXiv:1606.01043v2.
+\bibitem{EPD} Erd\H{o}s Problem a Day, \emph{Erd\H{o}s Problem \#165: working report} (26 July 2026),
+\url{https://erdosproblemaday.com/report/165}.
+\bibitem{FAR} Z.~Zheng, S.~Zhang, J.~Avigad, P.~Tetali, S.~Welleck, \emph{The Problem Is the Problem: Towards Scalable
+Mathematical Discovery}, arXiv:2608.16977 (August 2026), Appendix~C.3.
+\bibitem{GH} \texttt{1337isnot1337/solved-conjectures}, \emph{results/triangle-free-independence-ratio}, pull request \#1934
+(merged 13 December 2026), commit \texttt{bbd01eb2af15}\allowbreak\texttt{a67bab455944}\allowbreak\texttt{f29cfae009ac8861}, issue \#1919,
+\url{https://github.com/1337isnot1337/solved-conjectures/pull/1934}. Not peer reviewed.
+\bibitem{HHKP} Z.~Hefty, P.~Horn, D.~King, F.~Pfender, \emph{Improving $R(3,k)$ in just two bites}, arXiv:2510.19718.
+\bibitem{McKay} B.~D.~McKay, \emph{Ramsey graphs}, \url{https://users.cecs.anu.edu.au/~bdm/data/ramsey.html}.
+\bibitem{nauty} B.~D.~McKay, A.~Piperno, \emph{Practical graph isomorphism, II}, J.\ Symbolic Comput.\ 60 (2014), 94--112;
+nauty~2.9.3, \url{https://pallini.di.uniroma1.it/}.
+\bibitem{OEIS} OEIS Foundation, \emph{A006785: Number of triangle-free graphs on $n$ vertices}, \url{https://oeis.org/A006785}.
+\end{thebibliography}
+\end{document}

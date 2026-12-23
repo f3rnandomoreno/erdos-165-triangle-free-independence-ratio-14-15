@@ -1,0 +1,3 @@
+n=13 graphs=275086 (all triangle-free, alpha<=5) min_rho=244/169 (=1.4437869822) attained_by=1 example=Ls`?XGRQR@B`Kc alpha=4 Z=183 S=507
+n=14 graphs=263520 (all triangle-free, alpha<=5) min_rho=825/566 (=1.4575971731) attained_by=1 example=M`?GOIAGOaGO@HAE_ alpha=5 Z=495 S=1698
+n=15 graphs=64732 (all triangle-free, alpha<=5) min_rho=573/395 (=1.4506329114) attained_by=1 example=NoCo?DAAS_CD@EOP@OW alpha=5 Z=573 S=1975
